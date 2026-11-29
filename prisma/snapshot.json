@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "snapshotId": "catalog-46237975454-1",
+  "snapshotId": "catalog-46306828813-1",
   "schemaId": "8291d5031c654e9bf418e829256116ffd3084ecb63cf558751fd23e6546a56c6",
-  "createdAt": "2026-11-29T07:28:33.161Z",
+  "createdAt": "2026-11-29T20:32:24.660Z",
   "coverage": {
     "status": "partial",
     "cycleId": "37e41b25-02e8-46f0-bf7b-913e16ee9529",
@@ -11,24 +11,24 @@
     "reason": "152 tasks need retry",
     "scope": "Configured bounded discovery cycle; not all of GitHub and not a guarantee of freshness",
     "requestMetrics": {
-      "requests": 152,
+      "requests": 153,
       "byResource": {
-        "core": 152,
+        "core": 153,
         "search": 0,
         "code_search": 0
       },
       "rateLimitResponses": 0,
-      "waitedMs": 0,
+      "waitedMs": 1000,
       "buckets": {
         "core": {
-          "remaining": 3658,
-          "resetAt": 1795939362000
+          "remaining": 3219,
+          "resetAt": 1795986268000
         }
       }
     }
   },
   "database": {
-    "sha256": "b0ad86e44a1a1746ead1cc531315d0b3e15397365b4bab090fe4875c107c098c",
+    "sha256": "8e44f8130dcd59c392c6e01e04c138f07b14571d987f8ace3bf43e6fba4129f2",
     "bytes": 137850880,
     "schemaSha256": "57f78992a41d3ce9382f426b22fa81b9ffc4292095aa88b92d9285ccca250e4a",
     "counts": {
@@ -39,16 +39,16 @@
   },
   "source": {
     "kind": "github-release",
-    "tag": "catalog-46237975454-1",
-    "asset": "catalog-46237975454-1.db.gz",
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46237975454-1/catalog-46237975454-1.db.gz",
-    "sha256": "680cbc51b9453a801602deb85db8d84082c636e90123e52bb318f07bfc65d1e2",
+    "tag": "catalog-46306828813-1",
+    "asset": "catalog-46306828813-1.db.gz",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46306828813-1/catalog-46306828813-1.db.gz",
+    "sha256": "dc05fac52ab2632853d9cbaf0ce4cf4c17a6e8af08d6b58a51a396088dfcb90c",
     "bytes": 24516444
   },
   "checkpoint": {
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46237975454-1/catalog-46237975454-1.index-state.json",
-    "sha256": "18f1048e39b2fb501a32167bdf3f19d3d6fb82abaf2406c77f9706cd97e78439",
-    "bytes": 3329889
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46306828813-1/catalog-46306828813-1.index-state.json",
+    "sha256": "a2dab914165f54a9c5db7fb8f8c08718f4ae2bab2f61dcf0004884cc03266c38",
+    "bytes": 3329892
   },
   "catalogs": {
     "codex": {

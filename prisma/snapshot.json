@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "snapshotId": "catalog-46865409673-1",
+  "snapshotId": "catalog-47133716389-1",
   "schemaId": "8291d5031c654e9bf418e829256116ffd3084ecb63cf558751fd23e6546a56c6",
-  "createdAt": "2026-12-02T10:54:18.000Z",
+  "createdAt": "2026-12-03T15:04:46.526Z",
   "coverage": {
     "status": "partial",
     "cycleId": "37e41b25-02e8-46f0-bf7b-913e16ee9529",
@@ -21,14 +21,14 @@
       "waitedMs": 0,
       "buckets": {
         "core": {
-          "remaining": 903,
-          "resetAt": 1796209791000
+          "remaining": 3552,
+          "resetAt": 1796310949000
         }
       }
     }
   },
   "database": {
-    "sha256": "d3c62c6c8d644d3bfef441da5b95f7819b2867991463dd9c6d1b9317b30d58eb",
+    "sha256": "ea9eba1bb4a9f5e1eff0bdfafca44f98d48f95e11250dd65ca2f2450bacc4157",
     "bytes": 137850880,
     "schemaSha256": "57f78992a41d3ce9382f426b22fa81b9ffc4292095aa88b92d9285ccca250e4a",
     "counts": {
@@ -39,16 +39,16 @@
   },
   "source": {
     "kind": "github-release",
-    "tag": "catalog-46865409673-1",
-    "asset": "catalog-46865409673-1.db.gz",
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46865409673-1/catalog-46865409673-1.db.gz",
-    "sha256": "32d689e0dd631fb09972d81b895c453540b0035cfab0f8c277f34c38a709e461",
-    "bytes": 24516440
+    "tag": "catalog-47133716389-1",
+    "asset": "catalog-47133716389-1.db.gz",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-47133716389-1/catalog-47133716389-1.db.gz",
+    "sha256": "df8cce53a59411be1c37460b8b3b945dd8eb1d1cf4fa299a9595bcc863db3548",
+    "bytes": 24516445
   },
   "checkpoint": {
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-46865409673-1/catalog-46865409673-1.index-state.json",
-    "sha256": "4a72c20e3c7f89cdc402e97be48c5d29b8808cb13b2a99a882392a0bd8e37261",
-    "bytes": 3329888
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-47133716389-1/catalog-47133716389-1.index-state.json",
+    "sha256": "06a052b94099c8b20a067ac901163781272718878d46066c9aff371889120043",
+    "bytes": 3329889
   },
   "catalogs": {
     "codex": {

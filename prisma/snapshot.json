@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
-  "snapshotId": "catalog-50583470915-1",
+  "snapshotId": "catalog-50655924611-1",
   "schemaId": "8291d5031c654e9bf418e829256116ffd3084ecb63cf558751fd23e6546a56c6",
-  "createdAt": "2026-12-20T05:00:52.433Z",
+  "createdAt": "2026-12-20T17:22:55.767Z",
   "coverage": {
     "status": "partial",
     "cycleId": "37e41b25-02e8-46f0-bf7b-913e16ee9529",
     "startedAt": "2026-10-04T16:51:10.020Z",
     "completedAt": null,
-    "reason": "152 tasks need retry",
+    "reason": "151 tasks need retry",
     "scope": "Configured bounded discovery cycle; not all of GitHub and not a guarantee of freshness",
     "requestMetrics": {
       "requests": 152,
@@ -21,14 +21,14 @@
       "waitedMs": 0,
       "buckets": {
         "core": {
-          "remaining": 4622,
-          "resetAt": 1797744837000
+          "remaining": 4033,
+          "resetAt": 1797788167000
         }
       }
     }
   },
   "database": {
-    "sha256": "077039926a26940741501511205172c945102268dd157e3fd427935a0a600439",
+    "sha256": "3222e34010dc9a8f1d958425819f3a3e21f3d5d53aa692cc027581ffdf2bd317",
     "bytes": 137850880,
     "schemaSha256": "57f78992a41d3ce9382f426b22fa81b9ffc4292095aa88b92d9285ccca250e4a",
     "counts": {
@@ -39,16 +39,16 @@
   },
   "source": {
     "kind": "github-release",
-    "tag": "catalog-50583470915-1",
-    "asset": "catalog-50583470915-1.db.gz",
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-50583470915-1/catalog-50583470915-1.db.gz",
-    "sha256": "6581e5f4d7cab7f9131af086834ba27d150d9eddfa978d09d5b0065b3387b48f",
-    "bytes": 24516444
+    "tag": "catalog-50655924611-1",
+    "asset": "catalog-50655924611-1.db.gz",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-50655924611-1/catalog-50655924611-1.db.gz",
+    "sha256": "251b9c06619fab1e1282ff4d00bee118f235fd7da7de62aac241329960d5fc08",
+    "bytes": 24516443
   },
   "checkpoint": {
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-50583470915-1/catalog-50583470915-1.index-state.json",
-    "sha256": "2c0188ea6ffacd90242c041fd862efed51029b5e7d35b7acd85fcff8f9f59bd4",
-    "bytes": 3329889
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-50655924611-1/catalog-50655924611-1.index-state.json",
+    "sha256": "ad087f86ed27b1d0edc92e4bdfc4ca481fe833939d5d79ba33663ca543ceb77f",
+    "bytes": 3329740
   },
   "catalogs": {
     "codex": {

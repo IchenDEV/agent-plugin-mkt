@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "snapshotId": "catalog-51261276146-1",
+  "snapshotId": "catalog-51413025143-1",
   "schemaId": "8291d5031c654e9bf418e829256116ffd3084ecb63cf558751fd23e6546a56c6",
-  "createdAt": "2026-12-23T06:01:54.858Z",
+  "createdAt": "2026-12-23T19:00:56.309Z",
   "coverage": {
     "status": "partial",
     "cycleId": "37e41b25-02e8-46f0-bf7b-913e16ee9529",
@@ -21,14 +21,14 @@
       "waitedMs": 0,
       "buckets": {
         "core": {
-          "remaining": 4712,
-          "resetAt": 1798008579000
+          "remaining": 4663,
+          "resetAt": 1798055478000
         }
       }
     }
   },
   "database": {
-    "sha256": "a1011d722f01649e389e71ed5ab0efe561ddd2311cd29a6500b170ee645b6c04",
+    "sha256": "3f512840e9e1709c046eaf4b3da7c7047bf8b291e158f0ac9d8883e203da3296",
     "bytes": 137850880,
     "schemaSha256": "57f78992a41d3ce9382f426b22fa81b9ffc4292095aa88b92d9285ccca250e4a",
     "counts": {
@@ -39,15 +39,15 @@
   },
   "source": {
     "kind": "github-release",
-    "tag": "catalog-51261276146-1",
-    "asset": "catalog-51261276146-1.db.gz",
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51261276146-1/catalog-51261276146-1.db.gz",
-    "sha256": "9bde2338452483daa49853ba7ebd50ee44fe298017b78435ff26297c4945e672",
-    "bytes": 24516443
+    "tag": "catalog-51413025143-1",
+    "asset": "catalog-51413025143-1.db.gz",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51413025143-1/catalog-51413025143-1.db.gz",
+    "sha256": "0e7670ce6c54de67287cd86540858b29acfa3ee96f694d8718c09e85e5a6d390",
+    "bytes": 24516444
   },
   "checkpoint": {
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51261276146-1/catalog-51261276146-1.index-state.json",
-    "sha256": "f8fce0485a157babbbc1b6af8fb2d3dae981264f5dbc7967c403a019b6e96a8f",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51413025143-1/catalog-51413025143-1.index-state.json",
+    "sha256": "f4b98c38b2daa06ee2a188821eebf32053d8ed2f3ba3f08c61057d1f80fb888d",
     "bytes": 3329740
   },
   "catalogs": {

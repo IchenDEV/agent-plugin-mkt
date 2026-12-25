@@ -1,8 +1,8 @@
 {
   "formatVersion": 1,
-  "snapshotId": "catalog-51735820300-1",
+  "snapshotId": "catalog-51830996927-1",
   "schemaId": "8291d5031c654e9bf418e829256116ffd3084ecb63cf558751fd23e6546a56c6",
-  "createdAt": "2026-12-25T06:01:27.185Z",
+  "createdAt": "2026-12-25T18:44:35.965Z",
   "coverage": {
     "status": "partial",
     "cycleId": "37e41b25-02e8-46f0-bf7b-913e16ee9529",
@@ -21,14 +21,14 @@
       "waitedMs": 0,
       "buckets": {
         "core": {
-          "remaining": 4771,
-          "resetAt": 1798181783000
+          "remaining": 3223,
+          "resetAt": 1798225074000
         }
       }
     }
   },
   "database": {
-    "sha256": "7984b5ee6373122377a53ac682ba285347fbdd40b14f806a0e1c9de3bacc071e",
+    "sha256": "328510bb6b5d31775d127526a8bf4a15b608c921aa605f0b10af5abfcdae8744",
     "bytes": 137850880,
     "schemaSha256": "57f78992a41d3ce9382f426b22fa81b9ffc4292095aa88b92d9285ccca250e4a",
     "counts": {
@@ -39,15 +39,15 @@
   },
   "source": {
     "kind": "github-release",
-    "tag": "catalog-51735820300-1",
-    "asset": "catalog-51735820300-1.db.gz",
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51735820300-1/catalog-51735820300-1.db.gz",
-    "sha256": "232aa72874cffbc69a2ec4a72a4b1e0151d6cf68781a85cea0dfd4cb71ce4a60",
+    "tag": "catalog-51830996927-1",
+    "asset": "catalog-51830996927-1.db.gz",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51830996927-1/catalog-51830996927-1.db.gz",
+    "sha256": "21c3b52726f27dcc2819bb91c7dddf09ccd32cd3d13b908cd9f814a54b33ea04",
     "bytes": 24516444
   },
   "checkpoint": {
-    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51735820300-1/catalog-51735820300-1.index-state.json",
-    "sha256": "0141afdc20dea247fcedf33efd125cb0da2c39bbe2247f787074425b4e0263c2",
+    "url": "https://github.com/IchenDEV/agent-plugin-mkt/releases/download/catalog-51830996927-1/catalog-51830996927-1.index-state.json",
+    "sha256": "befcc31b8a3c2389ced3fa7758146f877938ac62482058d0909965a94e353fb7",
     "bytes": 3329740
   },
   "catalogs": {
